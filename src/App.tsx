@@ -34,8 +34,9 @@ import {
 } from './components/MotionPrimitives';
 import { ProjectCaseModal } from './components/ProjectCaseModal';
 import { ResearchAssistantSection } from './components/ResearchAssistantSection';
+import { WorldJourneyMap } from './components/WorldJourneyMap';
 
-const LOCALE_STORAGE_KEY = 'ives-portfolio-locale';
+const LOCALE_STORAGE_KEY = 'ives-portfolio-locale-v2';
 
 const MARQUEE_ITEMS = [
   'Curiosity into reality.',
@@ -47,14 +48,14 @@ const MARQUEE_ITEMS = [
 ];
 
 function getInitialLocale(): Locale {
-  if (typeof window === 'undefined') return 'zh';
+  if (typeof window === 'undefined') return 'en';
   try {
     const saved = localStorage.getItem(LOCALE_STORAGE_KEY);
-    if (saved === 'zh' || saved === 'en') return saved;
+    if (saved === 'en' || saved === 'zh') return saved;
   } catch {
     // Ignore storage read errors
   }
-  return 'zh';
+  return 'en';
 }
 
 export default function App() {
@@ -858,7 +859,12 @@ export default function App() {
         </section>
 
         {/* ================================================================= */}
-        {/* ROOM 07 & 08 · ATELIER RESEARCH STUDY & CORRESPONDENCE POSTCARD   */}
+        {/* ROOM 07 · WORLD ATLAS & HORIZON (TAINAN -> MIT)                   */}
+        {/* ================================================================= */}
+        <WorldJourneyMap locale={locale} />
+
+        {/* ================================================================= */}
+        {/* ROOM 08 & 09 · ATELIER RESEARCH STUDY & CORRESPONDENCE POSTCARD   */}
         {/* ================================================================= */}
         <div className="print:hidden">
           <ResearchAssistantSection locale={locale} />

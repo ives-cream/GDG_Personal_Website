@@ -266,20 +266,8 @@ export function MiyazakiPosterHero({
             <div
               className="inline-flex items-center p-1 rounded-lg bg-[#0D1A26]/65 backdrop-blur-md border border-white/20"
               role="group"
-              aria-label="語言切換"
+              aria-label="Language switcher"
             >
-              <button
-                type="button"
-                onClick={() => onLocaleChange('zh')}
-                aria-pressed={locale === 'zh'}
-                className={`px-2.5 py-1 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
-                  locale === 'zh'
-                    ? 'bg-[#FAF6EE] text-[#14232E]'
-                    : 'text-[#E7EFEA]/85 hover:text-white'
-                }`}
-              >
-                繁中
-              </button>
               <button
                 type="button"
                 onClick={() => onLocaleChange('en')}
@@ -291,6 +279,18 @@ export function MiyazakiPosterHero({
                 }`}
               >
                 EN
+              </button>
+              <button
+                type="button"
+                onClick={() => onLocaleChange('zh')}
+                aria-pressed={locale === 'zh'}
+                className={`px-2.5 py-1 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+                  locale === 'zh'
+                    ? 'bg-[#FAF6EE] text-[#14232E]'
+                    : 'text-[#E7EFEA]/85 hover:text-white'
+                }`}
+              >
+                繁中
               </button>
             </div>
           </div>

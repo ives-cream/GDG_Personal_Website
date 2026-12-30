@@ -260,8 +260,8 @@ export function ResearchAssistantSection({ locale }: ResearchAssistantSectionPro
               <div className="flex items-center justify-between gap-4">
                 <p className="text-xs font-mono tracking-[0.18em] text-[#A65B32]">
                   {locale === 'zh'
-                    ? 'ROOM 07 · 工坊研究問答書齋'
-                    : 'ROOM 07 · ATELIER RESEARCH GUIDE'}
+                    ? 'ROOM 08 · 工坊研究問答書齋'
+                    : 'ROOM 08 · ATELIER RESEARCH GUIDE'}
                 </p>
                 <HankoSeal text="問答" size="sm" />
               </div>
