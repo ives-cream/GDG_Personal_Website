@@ -1,0 +1,6 @@
+{
+  "name": "IVES — 朱振瑋 Chen-Wei (Ives) Chu",
+  "description": "Curiosity into reality. 朱振瑋（Chen-Wei Ives Chu）的互動式 3D 個人品牌、研究作品集與履歷網站，專注於計算神經科學、心血管數位孿生、混合實境醫療訓練與人工智慧。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

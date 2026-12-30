@@ -1,0 +1,223 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Noto Sans TC", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: "Cormorant Garamond", "Noto Serif TC", Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+}
+
+/* Japanese Editorial Vertical Writing (Tategaki) */
+.tategaki {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+}
+
+.tategaki-latin {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+/* Hand-pressed Archival Watercolor Paper & Naturalist Folio Surfaces */
+.ghibli-paper {
+  background-color: #f7f2e8;
+  background-image:
+    radial-gradient(ellipse at 14% 0%, rgba(232, 189, 114, 0.16), transparent 54%),
+    radial-gradient(ellipse at 88% 100%, rgba(92, 146, 118, 0.13), transparent 55%),
+    linear-gradient(to right, rgba(46, 74, 58, 0.042) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(46, 74, 58, 0.042) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 72px 72px, 72px 72px;
+}
+
+.ghibli-linen {
+  background-color: #efe9dc;
+  background-image:
+    radial-gradient(ellipse at 82% 12%, rgba(117, 154, 171, 0.14), transparent 50%),
+    radial-gradient(ellipse at 12% 88%, rgba(182, 101, 71, 0.09), transparent 50%);
+}
+
+.ghibli-meadow-mist {
+  background-color: #f2f5ee;
+  background-image:
+    radial-gradient(ellipse at 85% 8%, rgba(114, 168, 134, 0.14), transparent 50%),
+    radial-gradient(ellipse at 12% 92%, rgba(229, 184, 105, 0.13), transparent 50%),
+    radial-gradient(rgba(42, 74, 58, 0.09) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 28px 28px;
+}
+
+.arch-grid-midnight {
+  background-image:
+    linear-gradient(to right, rgba(229, 184, 105, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(140, 194, 176, 0.05) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+.arch-grid-paper {
+  background-image:
+    linear-gradient(to right, rgba(42, 74, 58, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(42, 74, 58, 0.045) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+.arch-dots-midnight {
+  background-image: radial-gradient(rgba(229, 184, 105, 0.14) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Tactile analog paper fiber overlay (SVG fractalNoise data URI) */
+.paper-grain-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
+  background-size: 220px 220px;
+}
+
+/* 35mm Mitaka Cinema Filmstrip Sprocket Perforations */
+.filmstrip-sprockets {
+  background-image: repeating-linear-gradient(
+    to right,
+    transparent 0px,
+    transparent 12px,
+    rgba(247, 242, 232, 0.85) 12px,
+    rgba(247, 242, 232, 0.85) 26px,
+    transparent 26px,
+    transparent 38px
+  );
+}
+
+/* Hide scrollbars cleanly for horizontal filmstrip reel */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Pointer-following warm lantern sheen (compositor opacity only) */
+.spotlight-surface {
+  position: relative;
+}
+
+.spotlight-surface::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  opacity: 0;
+  transition: opacity 220ms cubic-bezier(0.16, 1, 0.3, 1);
+  background: radial-gradient(
+    440px circle at var(--spot-x, 50%) var(--spot-y, 50%),
+    rgba(244, 201, 122, 0.16),
+    rgba(79, 209, 197, 0.06) 42%,
+    transparent 70%
+  );
+}
+
+.spotlight-surface:hover::after {
+  opacity: 1;
+}
+
+@keyframes editorial-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-editorial-marquee {
+  animation: editorial-marquee 44s linear infinite;
+}
+
+@keyframes ghibli-mote-drift {
+  0%,
+  100% {
+    transform: translate3d(0px, 0px, 0px) scale(0.92);
+    opacity: 0.28;
+  }
+  35% {
+    transform: translate3d(16px, -22px, 0px) scale(1.15);
+    opacity: 0.78;
+  }
+  70% {
+    transform: translate3d(-12px, -38px, 0px) scale(0.98);
+    opacity: 0.45;
+  }
+}
+
+.animate-ghibli-mote {
+  animation: ghibli-mote-drift 11s ease-in-out infinite;
+}
+
+@keyframes ghibli-wind-sway {
+  0%,
+  100% {
+    transform: rotate(-2.4deg) translateX(0px);
+  }
+  50% {
+    transform: rotate(3deg) translateX(2px);
+  }
+}
+
+.animate-ghibli-sway {
+  transform-origin: center bottom;
+  animation: ghibli-wind-sway 7s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-editorial-marquee,
+  .animate-ghibli-mote,
+  .animate-ghibli-sway {
+    animation: none;
+  }
+  .spotlight-surface::after {
+    display: none;
+  }
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+  body {
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+  body * {
+    visibility: hidden;
+  }
+  #latex-resume-sheet,
+  #latex-resume-sheet * {
+    visibility: visible;
+  }
+  #latex-resume-sheet {
+    position: fixed;
+    inset: 0;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+}
