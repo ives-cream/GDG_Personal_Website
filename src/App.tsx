@@ -828,22 +828,22 @@ export default function App() {
               </div>
             </ChapterReveal>
 
-            {/* Technical Skills 10-Domain Ledger */}
+            {/* Technical Skills 5-Domain Ledger */}
             <ChapterReveal className="space-y-6">
               <div className="flex flex-wrap items-baseline justify-between gap-4">
                 <h3 className="font-serif text-2xl font-semibold text-[#1D2B24]">
                   {locale === 'zh'
-                    ? '十大技術領域光譜 · Technical Skills'
+                    ? '五大核心技術領域 · Technical Skills'
                     : 'Technical Skills Matrix'}
                 </h3>
-                <span className="text-xs font-mono text-[#5B7065]">10 DOMAINS</span>
+                <span className="text-xs font-mono text-[#5B7065]">5 DOMAINS</span>
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 border-t border-[#3F5E4D]/22">
+              <div className="divide-y divide-[#3F5E4D]/22 border-y border-[#3F5E4D]/22">
                 {SKILL_GROUPS.map((group) => (
                   <div
                     key={group.domain}
-                    className="py-4 border-b border-[#3F5E4D]/22 flex flex-col sm:flex-row sm:items-baseline justify-between gap-2"
+                    className="py-4 flex flex-col sm:flex-row sm:items-baseline justify-between gap-2"
                   >
                     <div className="text-sm font-semibold text-[#1D2B24] shrink-0">
                       {locale === 'zh' ? `${group.zhDomain} · ${group.domain}` : group.domain}

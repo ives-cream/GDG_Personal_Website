@@ -495,6 +495,36 @@ export const PUBLICATIONS: PublicationItem[] = [
 
 export const EDUCATION_JOURNEY: EducationItem[] = [
   {
+    period: '2026.04 – Present',
+    school: {
+      zh: 'Wireless and Mobile Services Laboratory / Cyber-physical Service Laboratory',
+      en: 'Wireless and Mobile Services Laboratory / Cyber-physical Service Laboratory',
+    },
+    degree: {
+      zh: 'WMSLab 研究成員（Researcher）',
+      en: 'WMSLab — Research Member',
+    },
+    highlights: {
+      zh: '無線與行動服務實驗室 / 虛實整合服務實驗室',
+      en: 'Wireless, Mobile & Cyber-Physical Services Research',
+    },
+  },
+  {
+    period: '2025.08 – 2026.03',
+    school: {
+      zh: '南臺科技大學 資訊工程系（Prof. Dr. Tsung-Lu Michael Lee）',
+      en: 'Dept. of CSIE, STUST (Prof. Dr. Tsung-Lu Michael Lee)',
+    },
+    degree: {
+      zh: 'Generative AI Lab 研究成員（Researcher）',
+      en: 'Generative AI Lab — Research Member',
+    },
+    highlights: {
+      zh: '伺服器端網頁語言課程助教 · IEEE ICCE-TW / IFMIA / KES 2026 研究發表',
+      en: 'Teaching Assistant for Server Page Language · IEEE ICCE-TW / IFMIA / KES 2026 Research',
+    },
+  },
+  {
     period: '2024.08 – Present',
     school: {
       zh: '南臺科技大學（Southern Taiwan University of Science and Technology）',
@@ -503,10 +533,6 @@ export const EDUCATION_JOURNEY: EducationItem[] = [
     degree: {
       zh: '資訊工程系 學士學位（B.S. in Computer Science and Information Engineering）',
       en: 'B.S. in Computer Science and Information Engineering',
-    },
-    highlights: {
-      zh: 'Generative AI Laboratory 研究成員 · 伺服器端網頁語言課程助教（Prof. Dr. Tsung-Lu Michael Lee）',
-      en: 'Generative AI Laboratory Researcher · Teaching Assistant for Server Page Language (Prof. Dr. Tsung-Lu Michael Lee)',
     },
   },
   {
@@ -527,16 +553,31 @@ export const EDUCATION_JOURNEY: EducationItem[] = [
 ];
 
 export const SKILL_GROUPS: SkillGroup[] = [
-  { domain: 'Programming', zhDomain: '程式語言', skills: ['Python', 'C++', 'Dart'] },
-  { domain: 'Algorithms', zhDomain: '演算法與理論', skills: ['Data Structures', 'Algorithms', 'Optimization'] },
-  { domain: 'AI / ML', zhDomain: '人工智慧與深度學習', skills: ['PyTorch', 'Machine Learning', 'Deep Learning', 'CNN', 'LSTM', 'Transformer'] },
-  { domain: 'Generative AI', zhDomain: '生成式 AI', skills: ['LLM', 'RAG', 'Multimodal AI', 'Speech AI'] },
-  { domain: 'Mixed Reality & Medical Training', zhDomain: '混合實境與醫療訓練', skills: ['Meta Quest', 'Unity', 'BLE', 'Edge Sensing'] },
-  { domain: 'Embedded Systems', zhDomain: '嵌入式系統', skills: ['ESP32', 'Raspberry Pi', 'Jetson AGX Orin'] },
-  { domain: 'Communication', zhDomain: '通訊與網路協定', skills: ['BLE', 'LoRa', 'Wi-Fi', 'TCP/IP'] },
-  { domain: 'Cybersecurity', zhDomain: '資訊安全', skills: ['Linux', 'Web Security', 'Network Security', 'CTF'] },
-  { domain: 'Software Engineering', zhDomain: '軟體工程', skills: ['Flutter', 'Firebase', 'Git', 'Frontend', 'Backend'] },
-  { domain: 'Biomedical Computing', zhDomain: '生醫計算', skills: ['ECG', 'Physiological Signal Processing', 'Cardiac Digital Twin'] },
+  {
+    domain: 'AI & Deep Learning',
+    zhDomain: '人工智慧與深度學習',
+    skills: ['PyTorch', 'Deep Learning', 'LLM', 'RAG', 'Multimodal & Speech AI'],
+  },
+  {
+    domain: 'Biomedical & Digital Twin',
+    zhDomain: '生醫計算與數位孿生',
+    skills: ['ECG', 'HRV', 'Physiological Signals', 'Cardiac Digital Twin'],
+  },
+  {
+    domain: 'Mixed Reality & Embedded',
+    zhDomain: '混合實境與嵌入式系統',
+    skills: ['Meta Quest', 'Unity', 'ESP32', 'Jetson Orin', 'BLE', 'Edge Sensing'],
+  },
+  {
+    domain: 'Programming & Algorithms',
+    zhDomain: '程式設計與演算法',
+    skills: ['Python', 'C++', 'Dart', 'Data Structures', 'Algorithms'],
+  },
+  {
+    domain: 'Systems & Cybersecurity',
+    zhDomain: '軟體系統與資訊安全',
+    skills: ['Linux', 'Flutter', 'Firebase', 'Network & Web Security', 'Git'],
+  },
 ];
 
 export const CERTIFICATIONS: CertificationItem[] = [
