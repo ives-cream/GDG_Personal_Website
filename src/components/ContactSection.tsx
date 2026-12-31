@@ -241,13 +241,11 @@ export function ContactSection({ locale }: ContactSectionProps) {
                 </dt>
                 <dd>
                   <a
-                    href={MASTER_IDENTITY.cvPdfPath}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    href="#cv"
                     className="inline-flex items-center gap-1.5 font-medium text-[#2D5E4C] hover:text-[#A65B32] hover:underline transition-colors"
                   >
                     <FileText className="w-3.5 h-3.5" aria-hidden="true" />
-                    <span>{locale === 'zh' ? '檢視原始 CV (PDF)' : 'View Original CV (PDF)'}</span>
+                    <span>{locale === 'zh' ? '檢視一頁式 LaTeX 履歷' : 'View LaTeX Academic CV'}</span>
                   </a>
                 </dd>
               </div>
