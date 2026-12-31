@@ -108,9 +108,7 @@ export function LatexResumeSection({ locale, onOpenProject }: LatexResumeSection
                       <div className="font-medium">
                         M.S. in Computer Science and Information Engineering
                       </div>
-                      <div className="text-[#45584E]">
-                        Graduate Program in Computer Science and Information Engineering
-                      </div>
+                      <div className="text-[#45584E]">Tainan, Taiwan</div>
                     </div>
                     <div className="font-mono text-xs tabular-nums shrink-0 text-[#354B40]">
                       Jul 2026 – Present

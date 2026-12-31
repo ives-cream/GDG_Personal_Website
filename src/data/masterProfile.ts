@@ -104,7 +104,7 @@ export const MASTER_IDENTITY = {
   phone: '0909321186',
   linkedin: 'https://www.linkedin.com/in/ives-cream',
   github: 'https://github.com/Ives-Cream',
-  cvPdfPath: `${import.meta.env.BASE_URL}assets/aistudio/Chen-Wei_Chu_Ives_18a58dc2.pdf`,
+  cvPdfPath: `${import.meta.env.BASE_URL}assets/aistudio/Chen-Wei_Chu_Ives_18a58dc2.pdf?v=2`,
   intro: {
     zh: '我是 Ives（朱振瑋），一位以研究為導向的工程開發者，專注於人工智慧、生醫工程與數位孿生技術的交集。我對透過計算建模理解複雜的人體生理系統充滿好奇，並希望將研究成果轉化為能解決真實問題的技術。',
     en: 'I’m Ives, a research-oriented engineer exploring the intersection of artificial intelligence, biomedical engineering, and digital twin technologies. I’m particularly interested in understanding complex human physiological systems through computational modeling and transforming research into meaningful technological solutions.',
@@ -270,7 +270,7 @@ export const SELECTED_PROJECTS: SelectedProject[] = [
     ],
     referenceLink: {
       label: { zh: '檢視新版正式履歷 (PDF)', en: 'View Latest CV (PDF)' },
-      href: `${import.meta.env.BASE_URL}assets/aistudio/Chen-Wei_Chu_Ives_18a58dc2.pdf`,
+      href: `${import.meta.env.BASE_URL}assets/aistudio/Chen-Wei_Chu_Ives_18a58dc2.pdf?v=2`,
     },
   },
   {
