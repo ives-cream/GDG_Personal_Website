@@ -106,6 +106,20 @@ export function LatexResumeSection({ locale, onOpenProject }: LatexResumeSection
                   <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-0.5">
                     <div>
                       <div className="font-medium">
+                        M.S. in Computer Science and Information Engineering
+                      </div>
+                      <div className="text-[#45584E]">
+                        Graduate Program in Computer Science and Information Engineering
+                      </div>
+                    </div>
+                    <div className="font-mono text-xs tabular-nums shrink-0 text-[#354B40]">
+                      Jul 2026 – Present
+                    </div>
+                  </div>
+
+                  <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-0.5">
+                    <div>
+                      <div className="font-medium">
                         Southern Taiwan University of Science and Technology, Tainan, Taiwan
                       </div>
                       <div className="text-[#45584E]">
@@ -113,7 +127,7 @@ export function LatexResumeSection({ locale, onOpenProject }: LatexResumeSection
                       </div>
                     </div>
                     <div className="font-mono text-xs tabular-nums shrink-0 text-[#354B40]">
-                      Aug 2024 – Present
+                      Aug 2024 – Jun 2026
                     </div>
                   </div>
 

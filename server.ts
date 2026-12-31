@@ -27,7 +27,8 @@ const IVES_SYSTEM_INSTRUCTION = `你是 IVES（朱振瑋 / Chen-Wei (Ives) Chu�
 
 【02. Education｜學歷】
 - 2019.09 – 2024.06：南臺科技大學（Southern Taiwan University of Science and Technology）資訊工程科 副學士（Associate Degree in CSIE）；榮獲 2020、2021、2022 連續三年第二學期學業優秀獎。
-- 2024.08 – Present：南臺科技大學 資訊工程系 學士（B.S. in CSIE）。
+- 2024.08 – 2026.06：南臺科技大學 資訊工程系 學士（B.S. in CSIE，2026 年 6 月畢業）。
+- 2026.07 – Present：碩士在讀（M.S. Student）。
 - 2025.08 – 2026.03：Generative AI Lab 研究成員與伺服器端網頁語言課程助教（Prof. Dr. Tsung-Lu Michael Lee）。
 - 2026.04 – Present：WMSLab（Wireless and Mobile Services Laboratory / Cyber-physical Service Laboratory）研究成員。
 

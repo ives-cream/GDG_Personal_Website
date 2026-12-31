@@ -495,6 +495,17 @@ export const PUBLICATIONS: PublicationItem[] = [
 
 export const EDUCATION_JOURNEY: EducationItem[] = [
   {
+    period: '2026.07 – Present',
+    school: {
+      zh: '資訊工程相關領域 碩士班（在讀）',
+      en: 'Graduate Program in Computer Science and Information Engineering',
+    },
+    degree: {
+      zh: '資訊工程研究所 碩士（M.S. in Computer Science and Information Engineering）',
+      en: 'M.S. in Computer Science and Information Engineering',
+    },
+  },
+  {
     period: '2026.04 – Present',
     school: {
       zh: 'Wireless and Mobile Services Laboratory / Cyber-physical Service Laboratory',
@@ -525,7 +536,7 @@ export const EDUCATION_JOURNEY: EducationItem[] = [
     },
   },
   {
-    period: '2024.08 – Present',
+    period: '2024.08 – 2026.06',
     school: {
       zh: '南臺科技大學（Southern Taiwan University of Science and Technology）',
       en: 'Southern Taiwan University of Science and Technology',
